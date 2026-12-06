@@ -15,7 +15,7 @@
     <extension library="lib" point="xbmc.python.module" />
     <extension point="xbmc.addon.metadata">
         <summary lang="en">stream-cinema.online - play content from web storage[CR]For proper functioning, it is necessary to [I]register at kra.sk and have payed account[/I].</summary>
-        <summary lang="cs">stream-cinema.online - prehravani obsahu z web ulozisk[CR]Pro spravne fungovani je potreba se [I]registrovat na kra.sk a mit aktivovane predplatne[/I].</summary>
+        <summary lang="cs">stream-cinema.online – přehrávání obsahu z webových úložišť[CR]Pro správné fungování je potřeba se [I]registrovat na kra.sk a mít aktivní předplatné[/I].</summary>
         <summary lang="sk">stream-cinema.online - prehravanie obsahu z webovych ulozisk [CR]Pre spravne fungovanie je potrebne sa [I]registrovat na kra.sk a mat aktivovane predplatne[/I].</summary>
         <platform>all</platform>
         <license>GNU GENERAL PUBLIC LICENSE. Version 3, 29 June 2007</license>
